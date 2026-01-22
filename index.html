@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portafolio - Andrés Gámez</title>
+
+  <!-- Fuentes e íconos -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" />
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="index.css" />
+</head>
+
+<body>
+  <div class="center-div">
+    <!-- ======== MENÚ LATERAL ======== -->
+    <div class="div-menu">
+      <div class="profile-picture">
+        <img src="imagen.png" alt="Foto de perfil" />
+      </div>
+
+      <h1 class="nombre">Andrés Gámez</h1>
+      <h3>Ing. de Software</h3>
+
+      <ul class="lista-redes">
+        <li><a href="https://www.instagram.com/a.gamez14?igsh=MWV3eXNmNW5vODNseQ=="><i class="bi bi-instagram"></i></a></li>
+        <li><a href="https://www.linkedin.com/in/andres-gamez-969619264/"><i class="bi bi-linkedin"></i></a></li>
+        <li><a href="#"><i class="bi bi-github"></i></a></li>
+      </ul>
+
+      <ul class="div-botones">
+        <li><button onclick="mostrarSeccion('inicio')"><i class="bi bi-house"></i>Inicio</button></li>
+        <li><button onclick="mostrarSeccion('sobremi')"><i class="bi bi-file-person"></i>Sobre mí</button></li>
+        <li><button onclick="mostrarSeccion('proyectos')"><i class="bi bi-briefcase"></i>Proyectos</button></li>
+        <li><button onclick="mostrarSeccion('curriculum')"><i class="bi bi-file-earmark"></i>Currículum</button></li>
+        <li><button onclick="mostrarSeccion('contacto')"><i class="bi bi-person-lines-fill"></i>Contacto</button></li>
+      </ul>
+    </div>
+
+    <!-- ======== CONTENIDO PRINCIPAL ======== -->
+    <div class="div-contenido">
+
+      <!-- ======== INICIO ======== -->
+      <section id="inicio" class="active">
+        <h1>¡Hola! <span>Soy Andrés</span></h1>
+        <p>Ingeniero en desarrollo y gestión de software</p>
+        <br />
+        <p>
+          Soy un desarrollador con experiencia en distintas herramientas de software y entornos de trabajo. 
+          He trabajado en la implementación de soluciones industriales y en la mejora de sistemas 
+          existentes, priorizando la eficiencia, la calidad del código y la automatización de procesos.
+        </p>
+        <div class="animacion"></div>
+        <p>
+          Me apasiona aprender nuevas tecnologías y transformar ideas en herramientas digitales útiles. 
+          Busco seguir creciendo profesionalmente en entornos donde la innovación y la mejora continua 
+          sean pilares fundamentales.
+        </p>
+      </section>
+
+      <!-- ======== SOBRE MÍ ======== -->
+      <section id="sobremi">
+        <h2>Sobre mí</h2>
+        <p>
+          Tengo experiencia en la <strong>automatización industrial y monitoreo de procesos</strong> mediante 
+          <strong>Ignition</strong>, además de habilidades sólidas en <strong>Python, SQL Server, PHP, JavaScript, HTML y CSS</strong>. 
+          He trabajado tanto en backend como en frontend, combinando la lógica de programación con interfaces intuitivas.
+        </p>
+
+        <h3 style="color:#00ffc8; margin-top:40px; text-align:center;">Herramientas y Tecnologías</h3>
+        <div class="skills-container">
+          <div class="skill"><i class="devicon-python-plain colored"></i><span>Python</span></div>
+          <div class="skill"><i class="devicon-php-plain colored"></i><span>PHP</span></div>
+          <div class="skill"><i class="devicon-javascript-plain colored"></i><span>JavaScript</span></div>
+          <div class="skill"><i class="devicon-mysql-plain colored"></i><span>SQL Server</span></div>
+          <div class="skill"><i class="devicon-csharp-plain colored"></i><span>C#</span></div>
+          <div class="skill"><i class="devicon-html5-plain colored"></i><span>HTML</span></div>
+          <div class="skill"><i class="devicon-css3-plain colored"></i><span>CSS</span></div>
+          <div class="skill">
+            <img src="https://www.nvtecnologias.com/web/image/124436-41f764c6/Logo-Ignition-Inverse%C2%AE%402x.d6698487831b.webp" 
+              alt="Ignition" 
+              style="width:45px; height:45px;" />
+            <span>Ignition</span>
+          </div>
+        </div>
+
+        <h3 style="color:#00ffc8; margin-top:50px; text-align:center;">Aptitudes</h3>
+        <div class="skills-container">
+          <div class="skill"><i class="bi bi-people"></i><span>Trabajo en equipo</span></div>
+          <div class="skill"><i class="bi bi-lightbulb"></i><span>Resolución de problemas</span></div>
+          <div class="skill"><i class="bi bi-diagram-3"></i><span>Pensamiento analítico</span></div>
+          <div class="skill"><i class="bi bi-gear"></i><span>Adaptabilidad</span></div>
+          <div class="skill"><i class="bi bi-person-check"></i><span>Responsabilidad</span></div>
+          <div class="skill"><i class="bi bi-chat-dots"></i><span>Comunicación efectiva</span></div>
+          <div class="skill"><i class="bi bi-rocket-takeoff"></i><span>Proactividad</span></div>
+          <div class="skill"><i class="bi bi-layers"></i><span>Gestión de proyectos</span></div>
+        </div>
+
+        <br /><br />
+        <p>
+          Me considero una persona analítica, proactiva y con una mentalidad orientada a resultados. 
+          Disfruto aprender nuevas tecnologías, colaborar en equipo y enfrentar desafíos que involucren innovación y mejora continua.
+        </p>
+      </section>
+
+      <!-- ======== PROYECTOS ======== -->
+      <section id="proyectos">
+        <h2>Proyectos</h2>
+        <div class="proyectos-grid">
+          <div class="proyecto"><h3>ProGoal Admin</h3><p>Plataforma para administrar ligas de fútbol.</p></div>
+          <div class="proyecto"><h3>Net Switch Manager</h3><p>Sistema para gestión de switches industriales.</p></div>
+          <div class="proyecto"><h3>Portafolio</h3><p>Mi sitio personal en HTML, CSS y JS.</p></div>
+        </div>
+      </section>
+
+      <!-- ======== CURRÍCULUM ======== -->
+      <section id="curriculum">
+        <h2>Currículum</h2>
+        <div class="cv-container">
+          <!-- EDUCACIÓN -->
+          <div class="cv-section">
+            <h3><i class="bi bi-mortarboard-fill"></i> Formación Académica</h3>
+            <div class="cv-item">
+              <h4>Ingeniería en Desarrollo y Gestión de Software</h4>
+              <p><strong>Universidad Tecnológica, Escobedo Nuevo Leon</strong> — 2023 - 2025</p>
+              <p>Formación orientada al desarrollo de software, bases de datos, gestión de proyectos, y automatización con un enfoque práctico en soluciones tecnológicas.</p>
+            </div>
+            <div class="cv-item">
+              <h4>Técnico Superior Universitario en Tecnologías de la Información — Área Desarrollo de Software Multiplataforma</h4>
+              <p><strong>Universidad Tecnológica, Escobedo Nuevo Leon</strong> — 2021 - 2023</p>
+              <p>Enfoque en diseño, desarrollo y mantenimiento de aplicaciones web y móviles, con competencias en programación, bases de datos y control de versiones.</p>
+            </div>
+          </div>
+
+          <!-- EXPERIENCIA PROFESIONAL -->
+          <div class="cv-section">
+            <h3><i class="bi bi-briefcase-fill"></i> Experiencia Profesional</h3>
+            <div class="cv-item">
+              <h4>Cedis JOMAR</h4>
+              <p><strong>Técnico</strong> | Abril 2023 - Mayo 2024</p>
+              <ul>
+                <li>Soporte técnico a usuarios (presencial y remoto) resolviendo incidencias de software, hardware, redes y sistemas operativos.</li>
+                <li>Mantenimiento correctivo y preventivo a equipos de computo (limpieza física, formateo, instalación de software). </li>
+                <li>Desarrollo de un sistema de tickets con <strong>PHP, JS y MySQL</strong>.</li>
+              </ul>
+            </div>
+
+            <div class="cv-item">
+              <br />
+              <h4>Denso México</h4>
+              <p><strong>Desarrollador de Software</strong> | Mayo 2024 - Mayo 2025</p>
+              <ul>
+                <li>Desarrollo e implementación de proyectos de software desde cero y mejora de sistemas existentes utilizando
+                    <strong> Ignition, Python y SQL Server </strong> enfocado a soluciones eficientes y adaptadas a requerimientos industriales. </li>
+                <li>Transformación, extracción y manipulación de datos desde diversas fuentes (tags industriales, bases de datos SQL, archivos 
+                     externos) para alimentar dashboards, reportes y sistemas de monitoreo.</li>
+              </ul>
+            </div>
+
+            <div class="cv-item">
+              <br />
+              <h4>ASC - Administración y Servicios Computacionales</h4>
+              <p><strong>Ingeniero de Soporte TI</strong> | Julio 2025 - Noviembre 2025</p>
+              <ul>
+                <li>Preparación y configuración de equipos nuevos, incluyendo el respaldo y verificación de información y aplicaciones.</li>
+                <li>Instalación y entrega de equipos en los puestos de trabajo, verificando el correcto funcionamiento de del hardware y software</li>
+                <li>Soporte Técnico a usuarios durante el proceso de implementación, atendiendo incidencias de hardware, software, red y configuración de periféricos garantizando
+                    la continuidad operativa en las areas de trabajo. </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- CONOCIMIENTOS -->
+          <div class="cv-section">
+            <h3><i class="bi bi-cpu-fill"></i> Conocimientos Técnicos</h3>
+            <ul class="cv-list">
+              <li><strong>Lenguajes:</strong> Python, PHP, JavaScript, C#, SQL</li>
+              <li><strong>Desarrollo Web:</strong> HTML5, CSS3, Bootstrap, APIs REST, Angular, Ionic</li>
+              <li><strong>Bases de Datos:</strong> MySQL, SQL Server, Mongo DB</li>
+              <li><strong>Plataformas:</strong> Ignition, Git, Visual Studio Code</li>
+              <li><strong>Otras herramientas:</strong> Paqueteria Office (Excel, Power Point, Word, Access), Domo</li>
+            </ul>
+          </div>
+
+          <!-- IDIOMAS -->
+          <div class="cv-section">
+            <h3><i class="bi bi-translate"></i> Idiomas</h3>
+            <ul class="cv-list">
+              <li><strong>Español:</strong> Nativo</li>
+              <li><strong>Inglés:</strong> Nivel Intermedio — en aprendizaje continuo</li>
+            </ul>
+          </div>
+
+          <!-- CERTIFICACIONES -->
+          <div class="cv-section">
+            <h3><i class="bi bi-award-fill"></i> Educación adicional</h3>
+            <ul class="cv-list">
+              <li>Curso de Python - UDEMY</li>
+              <li>Curso de JavaScript - UDEMY</li>
+              <li>Curso de Inglés - Just English</li>
+            </ul>
+          </div>
+
+          
+      </section>
+
+      <!-- ======== CONTACTO ======== -->
+      <section id="contacto">
+        <h2>Contacto</h2>
+        
+          <h3><i class="bi bi-envelope"></i> agamez142c@gmail.com</h3>
+          <h3><i class="bi bi-telephone"></i> 8125751984</h3>
+          <h3><i class="bi bi-geo-alt"></i> San Luis Potosí, México</h3>
+        
+        <!-- DESCARGA -->
+          <div class="descargar-cv">
+            <a href="Curriculum_Andres_Gamez.pdf" download> Descargar CV en PDF <i class="bi bi-file-earmark-arrow-down"></i> </a>
+          </div>
+          <br>
+           <center> <a href="https://wa.me/8125751984" target="_blank" style="text-decoration: none;">
+          <button  type="button"> Enviar mensaje <span><i class="bi bi-whatsapp"></i></span> </button>
+          </a> </center>
+        </div>
+
+      </section>
+
+    </div>
+  </div>
+
+  <script>
+    function mostrarSeccion(id) {
+      const secciones = document.querySelectorAll(".div-contenido section");
+      secciones.forEach(sec => sec.classList.remove("active"));
+      document.getElementById(id).classList.add("active");
+    }
+  </script>
+</body>
+</html>
